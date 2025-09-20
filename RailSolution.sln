@@ -1,0 +1,43 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.36105.23
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Rail.Indexing", "Rail.Indexing\Rail.Indexing.csproj", "{D6BED7DC-63DE-48A2-A2C4-8D237AC5D793}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "rail-cli", "rail-cli\rail-cli.csproj", "{ECA31A6A-4879-4F99-B683-B8C50B4ADA96}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Rail.Indexing.Tests", "Rail.Indexing.Tests\Rail.Indexing.Tests.csproj", "{72B49ACB-A953-44A1-AB3F-B104DC5B7F2A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Rail.Api", "Rail.Api\Rail.Api.csproj", "{A70F3365-DFBE-4D8E-BF87-42CF82E747F7}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D6BED7DC-63DE-48A2-A2C4-8D237AC5D793}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D6BED7DC-63DE-48A2-A2C4-8D237AC5D793}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D6BED7DC-63DE-48A2-A2C4-8D237AC5D793}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D6BED7DC-63DE-48A2-A2C4-8D237AC5D793}.Release|Any CPU.Build.0 = Release|Any CPU
+		{ECA31A6A-4879-4F99-B683-B8C50B4ADA96}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{ECA31A6A-4879-4F99-B683-B8C50B4ADA96}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{ECA31A6A-4879-4F99-B683-B8C50B4ADA96}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{ECA31A6A-4879-4F99-B683-B8C50B4ADA96}.Release|Any CPU.Build.0 = Release|Any CPU
+		{72B49ACB-A953-44A1-AB3F-B104DC5B7F2A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{72B49ACB-A953-44A1-AB3F-B104DC5B7F2A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{72B49ACB-A953-44A1-AB3F-B104DC5B7F2A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{72B49ACB-A953-44A1-AB3F-B104DC5B7F2A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A70F3365-DFBE-4D8E-BF87-42CF82E747F7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A70F3365-DFBE-4D8E-BF87-42CF82E747F7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A70F3365-DFBE-4D8E-BF87-42CF82E747F7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A70F3365-DFBE-4D8E-BF87-42CF82E747F7}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {CE71F525-0A0B-4A90-BABC-71F0C14A4635}
+	EndGlobalSection
+EndGlobal
